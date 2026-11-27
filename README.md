@@ -12,7 +12,8 @@
 <p align="center">
   <a href="https://lk.globalhost.pro">Личный кабинет</a> ·
   <a href="https://t.me/orbit_key_bot">Telegram-бот</a> ·
-  <a href="https://github.com/OrbitPrivateNetwork/orbit/releases/latest">Скачать приложения</a>
+  <a href="https://github.com/OrbitPrivateNetwork/orbit/releases/latest">Android и Windows</a> ·
+  <a href="https://testflight.apple.com/join/Nrpyz2qp">iPhone и Mac (TestFlight)</a>
 </p>
 
 ---
@@ -22,7 +23,7 @@
 
 | Платформа | Где взять |
 |---|---|
-| iPhone и Mac | TestFlight, затем App Store |
+| iPhone и Mac | [TestFlight](https://testflight.apple.com/join/Nrpyz2qp), затем App Store |
 | Android и Android TV | `Orbit-<версия>.apk` в [релизах](https://github.com/OrbitPrivateNetwork/orbit/releases/latest) |
 | Windows | `Orbit-Setup-<версия>.exe` в [релизах](https://github.com/OrbitPrivateNetwork/orbit/releases/latest) |
 
